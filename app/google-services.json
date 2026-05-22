@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "247084107887",
+    "project_id": "lab7a---aqil",
+    "storage_bucket": "lab7a---aqil.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:247084107887:android:b12b46be990ee9b483659a",
+        "android_client_info": {
+          "package_name": "com.example.lab7a_aqil"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6ci7UOyo3C0WDunTMhCg3BgGMialOWrg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
